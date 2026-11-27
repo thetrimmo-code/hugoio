@@ -1,54 +1,6 @@
-<!DOCTYPE html>
-<html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Không tìm thấy trang - Hugo.io.vn</title>
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: { 
-                        'lunar-red': '#B91C1C', 
-                        'lunar-gold': '#F59E0B', 
-                        'paper': '#fdfbf7' 
-                    },
-                    fontFamily: { 
-                        sans: ['Roboto', 'sans-serif'], 
-                        serif: ['Noto Serif', 'serif']
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        body {
-            background-color: #f3f4f6;
-            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d1d5db' fill-opacity='0.2'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); 
-        }
-        
-        /* Hiệu ứng trôi nổi nhẹ cho khối 404 */
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-12px); }
-            100% { transform: translateY(0px); }
-        }
-        .animate-float {
-            animation: float 4s ease-in-out infinite;
-        }
-    </style>
-</head>
-<body class="font-sans text-gray-800 min-h-screen flex flex-col">
-
-    <!-- Chỗ để tải menu -->
-    <div id="navbar-placeholder"></div>
-
-    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 w-full flex items-center justify-center">
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Không tìm thấy trang – Hugo.io.vn</title><meta name="description" content="Trang bạn yêu cầu không tồn tại."><meta name="theme-color" content="#991b1b"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="robots" content="noindex"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="stylesheet" href="/assets/utilities.css"><link rel="stylesheet" href="/assets/site.css"><link rel="stylesheet" href="/assets/404.css"></head>
+<body><header class="site-header"><div class="site-nav"><a href="/" class="site-brand" aria-label="Hugo.io.vn - Trang chủ"><span class="brand-mark" aria-hidden="true">H</span><span>hugo<span class="brand-dot">.io.vn</span></span></a><nav aria-label="Điều hướng chính"><a href="/">Trang chủ</a><a href="/calendar.html">Lịch Vạn Niên</a><a href="https://tet.hugo.io.vn" class="external-link">Đếm ngược đến Tết <span aria-hidden="true">↗</span></a><a href="/about.html">Giới thiệu</a></nav></div></header>
+<main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 w-full flex items-center justify-center">
         
         <div class="text-center px-4">
             
@@ -135,21 +87,6 @@
         </div>
 
     </main>
-
-    <footer class="bg-gray-800 text-white text-center py-6 mt-auto relative z-10">
-        <p class="text-sm text-gray-400">&copy; <span id="year-footer"></span> Hugo.io.vn - Trạm Trò chơi & Tiện ích.</p>
-    </footer>
-
-    <script>
-        document.getElementById('year-footer').innerText = new Date().getFullYear();
-
-        // Tự động load menu từ file menu.html
-        document.addEventListener('DOMContentLoaded', () => {
-            fetch('/menu.html')
-                .then(r => r.ok ? r.text() : '')
-                .then(h => { if (h) document.getElementById('navbar-placeholder').innerHTML = h; })
-                .catch(err => console.error('Lỗi khi tải menu:', err));
-        });
-    </script>
-</body>
-</html>
+<footer class="site-footer"><div class="footer-inner"><div><a href="/" class="footer-brand">hugo.io.vn</a><p>Trò chơi tuổi thơ và tiện ích mỗi ngày.</p><p class="footer-copy">© <span id="year-footer">2026</span> Hugo.io.vn</p></div><nav aria-label="Liên kết cuối trang"><a href="/about.html">Giới thiệu</a><a href="/privacy-policy/">Chính sách bảo mật</a><a href="https://tet.hugo.io.vn">Đếm ngược đến Tết ↗</a></nav></div></footer>
+<script src="/assets/site.js" defer></script>
+</body></html>
